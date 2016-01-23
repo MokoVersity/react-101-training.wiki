@@ -1,6 +1,7 @@
 ## Preface
 
 * Understanding [hello, world](https://github.com/MokoVersity/react-101-training/tree/master/Simples/hello-world)
+* Understanding [JSX Transformer](https://github.com/MokoVersity/react-101-training/tree/master/Simples/react-backbone-jsx) and how to combine with Backbone.Model
 
 ## First React Project
 
