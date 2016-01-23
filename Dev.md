@@ -13,7 +13,7 @@ Create your own project from scratch, or use the project template.
 ```
 $ npm run build:webpack
 ```
-* 
+* Open **index.html** and play around with it !
 
 ### Use Project Template
 
