@@ -1,3 +1,7 @@
+## Preface
+
+* Understanding [hello, world](https://github.com/MokoVersity/react-101-training/tree/master/Simples/hello-world)
+
 ## First React Project
 
 Create your own project from scratch, or use the project template.
