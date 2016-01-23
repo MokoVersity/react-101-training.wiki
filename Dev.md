@@ -25,6 +25,6 @@ webpack built 6e73bfa715708810c2e5 in 44324ms
 ```
 * Open **http://localhost:3000/** and play around with **index.html** !
 
-### Use Project Template
+### Use project template
 
 * https://github.com/Casear/react-101-tutorials
