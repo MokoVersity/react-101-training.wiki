@@ -9,11 +9,17 @@ Create your own project from scratch, or use the project template.
  * gulp, semantic and etc
 * Compile semantic
 * Create a webpack project configuration
-* Build the webpack project
+* Build the web pack project for production
 ```
 $ npm run build:webpack
 ```
-* Open **index.html** and play around with it !
+* **or** start the dev immediately
+```
+$ node server.js 
+Listening at http://localhost:3000
+webpack built 6e73bfa715708810c2e5 in 44324ms
+```
+* Open **http://localhost:3000/** and play around with **index.html** !
 
 ### Use Project Template
 
